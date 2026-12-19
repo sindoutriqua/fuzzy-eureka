@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "repository": "https://github.com/sindoutriqua/fuzzy-eureka",
+  "guidesBaseUrl": "https://serialflow.io/en/guides/",
+  "examples": [
+    {
+      "id": "esp32-cdc-serial",
+      "path": "esp32-cdc-serial",
+      "sketchName": "ESP32_CDC_Serial",
+      "entryFile": "ESP32_CDC_Serial.ino",
+      "defaultFqbn": "esp32:esp32:esp32c3:CDCOnBoot=cdc",
+      "family": "esp32",
+      "tutorialSlug": "esp32-c3-s3-usb-cdc-serial"
+    },
+    {
+      "id": "uno-blink-serial",
+      "path": "uno-blink-serial",
+      "sketchName": "UnoBlinkSerial",
+      "entryFile": "UnoBlinkSerial.ino",
+      "defaultFqbn": "arduino:avr:uno",
+      "family": "avr",
+      "tutorialSlug": "arduino-uno-ch340-otg"
+    },
+    {
+      "id": "esp8266-blink-plotter",
+      "path": "esp8266-blink-plotter",
+      "sketchName": "ESP8266BlinkPlotter",
+      "entryFile": "ESP8266BlinkPlotter.ino",
+      "defaultFqbn": "esp8266:esp8266:nodemcuv2",
+      "family": "esp8266",
+      "tutorialSlug": "esp8266-nodemcu-serial-plotter"
+    },
+    {
+      "id": "esp32-s3-ota",
+      "path": "esp32-s3-ota",
+      "sketchName": "ESP32S3_WiFiOTA",
+      "entryFile": "ESP32S3_WiFiOTA.ino",
+      "defaultFqbn": "esp32:esp32:esp32s3:CDCOnBoot=cdc",
+      "family": "esp32",
+      "tutorialSlug": "esp32-s3-wifi-ota"
+    },
+    {
+      "id": "rp2040-serial-hello",
+      "path": "rp2040-serial-hello",
+      "sketchName": "PicoSerialHello",
+      "entryFile": "PicoSerialHello.ino",
+      "defaultFqbn": "rp2040:rp2040:rpipico",
+      "family": "arm",
+      "tutorialSlug": "rp2040-promicro-usb-recovery"
+    }
+  ]
+}
