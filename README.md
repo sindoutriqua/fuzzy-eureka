@@ -32,6 +32,10 @@ Guidelines:
 | `esp8266-blink-plotter` | `ESP8266BlinkPlotter.ino` | `esp8266:esp8266:nodemcuv2` | [ESP8266 NodeMCU & Serial Plotter](https://serialflow.io/en/guides/esp8266-nodemcu-serial-plotter/) |
 | `esp32-s3-ota` | `ESP32S3_WiFiOTA.ino` | `esp32:esp32:esp32s3:CDCOnBoot=cdc` | [ESP32-S3 Wi-Fi ArduinoOTA](https://serialflow.io/en/guides/esp32-s3-wifi-ota/) |
 | `rp2040-serial-hello` | `PicoSerialHello.ino` | `rp2040:rp2040:rpipico` | [Raspberry Pi Pico & Pro Micro USB Recovery](https://serialflow.io/en/guides/rp2040-promicro-usb-recovery/) |
+| `esp32s3-esp-console` | `ESP32S3_EspConsole.ino` | `esp32:esp32:esp32s3` | [ESP32-S3 esp_console on Android](https://serialflow.io/en/guides/esp32-s3-esp-console-android/) |
+| `nrf52840-vt100-console` | `Nrf52840_VT100_Console.ino` | `adafruit:nrf52:feather52840` | [nRF52840 VT100 Console on Android](https://serialflow.io/en/guides/nrf52840-vt100-console-android/) |
+
+> **Hardware tip for `nrf52840-vt100-console`:** Adafruit TinyUSB CDC waits for `DTR` before `(bool)Serial` becomes true. In SerialFlow Terminal's Console Extra Keys bar, scroll right and tap **`DTR`** to start the `ESC[6n]` VT100 handshake and `nrf52>` prompt.
 
 ## License
 

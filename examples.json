@@ -47,6 +47,24 @@
       "defaultFqbn": "rp2040:rp2040:rpipico",
       "family": "arm",
       "tutorialSlug": "rp2040-promicro-usb-recovery"
+    },
+    {
+      "id": "esp32s3-esp-console",
+      "path": "esp32s3-esp-console",
+      "sketchName": "ESP32S3_EspConsole",
+      "entryFile": "ESP32S3_EspConsole.ino",
+      "defaultFqbn": "esp32:esp32:esp32s3",
+      "family": "esp32",
+      "tutorialSlug": "esp32-s3-esp-console-android"
+    },
+    {
+      "id": "nrf52840-vt100-console",
+      "path": "nrf52840-vt100-console",
+      "sketchName": "Nrf52840_VT100_Console",
+      "entryFile": "Nrf52840_VT100_Console.ino",
+      "defaultFqbn": "adafruit:nrf52:feather52840",
+      "family": "arm",
+      "tutorialSlug": "nrf52840-vt100-console-android"
     }
   ]
 }
